@@ -359,3 +359,10 @@ Lucky Numbers (easy)
 Knapsack
 
 Apple Division
+
+
+
+15 days of code 
+
+did video and practice of nodejs from piyush till creating own http server 
+3 1000 rating question 
